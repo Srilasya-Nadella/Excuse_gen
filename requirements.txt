@@ -1,0 +1,6 @@
+gradio
+transformers
+gtts
+speechrecognition
+pydub
+Pillow
